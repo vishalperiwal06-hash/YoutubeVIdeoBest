@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.mp4
+*.wav
+*.mp3
+*.onnx
+*.pt
+node_modules/
+.venv/
+__pycache__/
+exports/
+credentials*.json
+token*.json
