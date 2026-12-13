@@ -1,0 +1,2 @@
+# Connections
+GitHub and vidIQ connected. Pexels/Pixabay excluded. Interactive image generation available; unattended image/video generation not verified. YouTube channel and OAuth must be authorized by owner; never collect secrets in chat or commit them. Test local rendering and TTS before enabling scheduling. GitHub Actions only for legitimate project CI within usage terms; no assumed free production compute.
