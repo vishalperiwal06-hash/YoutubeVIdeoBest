@@ -1,0 +1,2 @@
+# Script-driven production
+For each verified script split narration into scenes. Record image prompt, motion prompt, caption, sound cue and duration per scene. Generate original visuals; avoid generic stock. Use consistent palette and characters, animated diagrams, purposeful transitions, readable captions and expressive voice. Measure audio durations before timing scenes. Validate licenses, facts, audio clipping, caption safe zones and final resolution. Never publish without passing QC. Use no paid APIs without approval.
