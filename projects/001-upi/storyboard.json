@@ -1,0 +1,32 @@
+{
+  "title": "UPI free hai, phir paisa kaun kamata hai?",
+  "sources": [
+    "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2310586&lang=2&reg=48"
+  ],
+  "scenes": [
+    {
+      "voice": "Aapne chai ke sau rupaye UPI se diye. Aapse extra charge nahi liya gaya. Toh payment apps ka paisa kahan se aata hai?",
+      "visual": "Original cinematic Indian tea stall, phone near fictional QR stand",
+      "motion": "Push in, animated 100 rupee transfer",
+      "caption": "UPI FREE?"
+    },
+    {
+      "voice": "September do hazaar chhabbees ke naye framework mein, person to person payments free hain. Do hazaar rupaye tak ki merchant payments bhi free hain.",
+      "visual": "Original split screen of friends and small shop",
+      "motion": "Animated zero fee badges",
+      "caption": "₹0 customer fee"
+    },
+    {
+      "voice": "Lekin kuch bade merchant payments par merchant discount rate lagta hai. Aam eligible transaction par yeh zero point four percent hai.",
+      "visual": "Animated merchant checkout and fee diagram",
+      "motion": "Reveal fee percentage",
+      "caption": "0.4% eligible MDR"
+    },
+    {
+      "voice": "Yeh fee banks aur payment ecosystem ke participants mein baanti jaati hai. Eligible chhote dukandaar exempt hain. Customer par yeh fee nahi lagti.",
+      "visual": "Original bank and app network diagram",
+      "motion": "Branching money flow",
+      "caption": "Merchant fee ≠ customer fee"
+    }
+  ]
+}
