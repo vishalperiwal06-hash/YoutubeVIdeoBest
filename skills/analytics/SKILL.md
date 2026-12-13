@@ -1,0 +1,2 @@
+# Learning loop
+Collect authorized aggregate YouTube analytics at 24h, 7d and 28d. Compare similar formats and lengths; record hook, scene boundaries, retention dips/spikes, average view duration, percentage viewed, geography, traffic and subscriber gains. Use Studio exports where API metrics are unavailable. Treat small samples as inconclusive. Test one creative change at a time; log hypothesis, result and next action. Never infer individual viewer identities.
