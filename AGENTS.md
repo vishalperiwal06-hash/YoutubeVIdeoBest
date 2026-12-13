@@ -1,0 +1,2 @@
+# Production instructions
+Hindi/Hinglish first, Indian audience, original faceless explainers with dynamic captions, natural narration, licensed music and SFX. English motivation is a separate future experiment. Zero additional spend; no paid services without owner approval. Research via vidIQ and primary sources; verify claims and asset licenses. Render sequentially for Intel i3/8 GB RAM. Never commit credentials or publish unreviewed pilot content. Track actual tests and failures.
